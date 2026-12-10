@@ -3,7 +3,7 @@
 Final-year **Electronics & Communication Engineering** student at **VIT-AP University** (2023–2027), from Mangalore, Karnataka.
 I build hardware that thinks: embedded systems, IoT and edge AI on small devices.
 
-- 🔭 Incoming **research intern at IISc MAV Lab**, Department of Aerospace Engineering
+- 🔭 **Research intern at IISc MAV Lab**, Department of Aerospace Engineering
 - 🌱 Currently exploring drones, control systems and energy harvesting (TENG/PENG)
 - 🎸 Music club admin and hostel committee member at VIT-AP
 
