@@ -25,4 +25,4 @@ I build hardware that thinks: embedded systems, IoT and edge AI on small devices
 
 ## 📫 Reach me
 
-Open an issue on any repo or connect with me on LinkedIn.
+Connect with me on [LinkedIn](https://www.linkedin.com/in/prathiknaveen/) or open an issue on any repo.
